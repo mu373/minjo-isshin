@@ -772,6 +772,12 @@
 
 [底本の書誌情報](https://dcollections.lib.keio.ac.jp/ja/fukuzawa/a31/95)
 
+現代語訳と訳注はCC0 1.0 Universalで公開する。
+
+EPUBの表紙は『民情一新』（慶應義塾大学メディアセンターデジタルコレクション）第7コマの扉を切り出したもの。画像の利用には同館の利用条件が適用される。
+
+[表紙画像の利用条件](https://www.lib.keio.ac.jp/mita/files/Terms_of_Service.pdf)
+
 ## 福澤氏蔵版書目
 
 [画像第173コマ](https://iiif.lib.keio.ac.jp/FKZ/F7-A31/pdf/F7-A31.pdf#page=173)

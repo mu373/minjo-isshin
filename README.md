@@ -38,3 +38,10 @@ python3 scripts/build_epub.py    # 現代語訳からEPUBを作る
 
 - 一般的な指針: [docs/TRANSLATION_GUIDE.md](docs/TRANSLATION_GUIDE.md)
 - 本書固有の決まり（用語集、頁リンク、仕上げのチェック）: [docs/BOOK_GUIDE.md](docs/BOOK_GUIDE.md)
+
+## ライセンス
+
+- **文書: [CC0 1.0](LICENSE-CC0)**。現代語訳、訳注、翻刻の校訂・編集部分、README、`docs/` のガイドに適用。EPUBや青空文庫形式で配布する文章についても同様。
+- **ツール: [MIT](LICENSE-MIT)**。`scripts/` のPythonスクリプト、スタイルシート、外字変換表に適用。
+
+`original/` の表紙画像、IIIFマニフェストは慶應義塾大学の提供資料に由来し、本プロジェクトのライセンスの対象外です。表紙画像は[『民情一新』](https://dcollections.lib.keio.ac.jp/ja/fukuzawa/a31/95)（慶應義塾大学メディアセンターデジタルコレクション）第7コマの扉を切り出したものです。[画像データの利用条件](https://www.lib.keio.ac.jp/mita/files/Terms_of_Service.pdf)

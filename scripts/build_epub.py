@@ -165,7 +165,8 @@ def build(source, output):
             reading_order.append(path)
 
     files['nav.xhtml'] = xhtml('目次', '<nav epub:type="toc"><h1>目次</h1><ol>' + ''.join(nav) + '</ol></nav>')
-    files['book.css'] = CSS_PATH.read_text(encoding='utf-8')
+    mit = (CSS_PATH.parent.parent / 'LICENSE-MIT').read_text(encoding='utf-8')
+    files['book.css'] = f'/*\n{mit}*/\n' + CSS_PATH.read_text(encoding='utf-8')
     manifest = ''.join(f'<item id="s{i}" href="{p}" media-type="application/xhtml+xml"/>'
                        for i, p in enumerate(reading_order))
     spine = ''.join(f'<itemref idref="s{i}"/>' for i in range(len(reading_order)))
@@ -180,7 +181,7 @@ def build(source, output):
 <dc:subject>文明論</dc:subject><dc:subject>政治思想</dc:subject><dc:subject>明治時代</dc:subject>
 <dc:source>{SOURCE}</dc:source>
 <dc:source>福澤諭吉『民情一新』、東京、著者蔵版、明治十二年（1879年）八月刊。慶應義塾大学所蔵（請求記号　福 31-5 著作）。</dc:source>
-<dc:rights>表紙画像出典：慶應義塾大学メディアセンター『民情一新』第7コマ（扉）をトリミング。</dc:rights>
+<dc:rights>現代語訳・訳注：CC0 1.0 Universal。スタイルシート：MIT。表紙：『民情一新』（慶應義塾大学メディアセンターデジタルコレクション）第7コマの扉をトリミング。</dc:rights>
 <meta name="cover" content="cover-image"/><meta property="dcterms:modified">{stamp}</meta></metadata>
 <manifest>{manifest}<item id="toc" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
 <item id="cover-image" href="cover.jpg" media-type="image/jpeg" properties="cover-image"/>

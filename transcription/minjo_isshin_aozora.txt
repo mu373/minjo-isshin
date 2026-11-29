@@ -188,3 +188,4 @@
 所蔵：慶應義塾大学メディアセンター
 底本画像：https://dcollections.lib.keio.ac.jp/ja/fukuzawa/a31/95
 ※部分校正した文字起こしをもとに作成。底本ページは照合用の注記。
+翻刻の校訂・編集部分はCC0 1.0 Universalで公開する。
