@@ -3,3 +3,10 @@ name = "minjo-isshin"
 version = "0.1.0"
 requires-python = ">=3.8"
 dependencies = []
+
+[dependency-groups]
+# Runtime for the pinned NDLOCR-Lite source checkout (CPU image-to-JSON path).
+ocr = ["lxml", "networkx", "numpy", "onnxruntime", "opencv-python-headless", "pillow", "pyyaml", "tqdm"]
+
+[tool.uv.dependency-groups]
+ocr = { requires-python = ">=3.11" }

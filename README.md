@@ -13,7 +13,7 @@
 | ディレクトリ | 内容 |
 |---|---|
 | `original/` | 原本PDF、IIIFマニフェスト |
-| `transcription/` | 文字起こし。`minjo_isshin_ocr.txt`（原本の行どおり。これを手で直す）と、そこから生成する `minjo_isshin_aozora.txt`（青空文庫形式）、`minjo_isshin_aozora_sjis.zip`（同 Shift_JIS） |
+| `transcription/` | 文字起こし。`minjo_isshin_ocr_raw.txt`（未校正のOCR出力、手動編集しない）、`minjo_isshin_ocr.txt`（原本の行どおり。これを手で直す）と、そこから生成する `minjo_isshin_aozora.txt`（青空文庫形式）、`minjo_isshin_aozora_sjis.zip`（同 Shift_JIS） |
 | `translation/` | 現代語訳 `minjo_isshin_modern_japanese.md` とEPUB |
 | `docs/` | 翻訳ガイド |
 | `scripts/` | 青空文庫形式とShift_JIS版の生成（`build_aozora.py`, `sjis_gaiji.tsv`）、EPUB生成（`build_epub.py`, `book.css`）、原稿チェック（`lint.py`） |
@@ -34,7 +34,9 @@ curl -o original/minjo_isshin_original.pdf https://iiif.lib.keio.ac.jp/FKZ/F7-A3
 
 ## 生成とチェック
 
-リポジトリのルートで実行します。各スクリプトはPythonの標準ライブラリだけを使います。
+原本PDFから翻刻の初稿を再作成する手順は [OCRと補正](scripts/ocr/README.md) を参照してください。
+
+以下の生成・チェックはリポジトリのルートで実行します。これらのスクリプトはPythonの標準ライブラリだけを使います。
 
 ```sh
 uv run scripts/build_aozora.py  # 文字起こしから青空文庫形式とShift_JIS版を作る

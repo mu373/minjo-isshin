@@ -1,2 +1,4 @@
 original/*.pdf
 .venv/
+/.ocr-work/
+__pycache__/
