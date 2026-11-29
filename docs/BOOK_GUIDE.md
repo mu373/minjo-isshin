@@ -22,7 +22,7 @@ pdftoppm -f $((N+10)) -l $((N+10)) -r 100 -png original/minjo_isshin_original.pd
 
 ## 文字起こし
 
-- 手で直すのは `transcription/minjo_isshin_ocr.txt` だけ。`minjo_isshin_aozora.txt` と `minjo_isshin_aozora_sjis.zip` は、`python3 scripts/build_aozora.py` で作り直す。
+- 手で直すのは `transcription/minjo_isshin_ocr.txt` だけ。`minjo_isshin_aozora.txt` と `minjo_isshin_aozora_sjis.zip` は、`uv run scripts/build_aozora.py` で作り直す。
 - `minjo_isshin_ocr.txt` は原本の行どおりに改行しているので、誤りが行をまたいでいることがある。
 - `minjo_isshin_ocr.txt` では、段落の初めの行の行頭に全角空白を置き、本文中の表は前後を空行で区切る。青空文庫形式の段落と表は、これをもとに組まれる。
 - Shift_JIS にない字が新しく出てくると、`build_aozora.py` がエラーで知らせる。そのときは `scripts/sjis_gaiji.tsv` に青空文庫の外字表記を足す。
@@ -58,7 +58,7 @@ https://archive.org/details/modernrussiacom00eckagoog
 ### 機械チェック
 
 ```sh
-python3 scripts/lint.py   # 問題がなければ OK と表示し、あれば行番号つきで列挙する
+uv run scripts/lint.py   # 問題がなければ OK と表示し、あれば行番号つきで列挙する
 ```
 
 `scripts/lint.py` が調べること:
@@ -72,7 +72,7 @@ python3 scripts/lint.py   # 問題がなければ OK と表示し、あれば行
 ### EPUB
 
 ```sh
-python3 scripts/build_epub.py   # translation/minjo_isshin_modern_japanese.md から同じ場所に .epub を作る
+uv run scripts/build_epub.py   # translation/minjo_isshin_modern_japanese.md から同じ場所に .epub を作る
 ```
 
 - 縦書きのEPUBでは、`scripts/build_epub.py` が算用数字を漢数字に変換する。

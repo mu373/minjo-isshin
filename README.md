@@ -28,10 +28,12 @@ curl -o original/minjo_isshin_original.pdf https://iiif.lib.keio.ac.jp/FKZ/F7-A3
 
 ## 生成とチェック
 
+リポジトリのルートで実行します。各スクリプトはPythonの標準ライブラリだけを使います。
+
 ```sh
-python3 scripts/build_aozora.py  # 文字起こしから青空文庫形式とShift_JIS版を作る
-python3 scripts/lint.py          # 現代語訳の機械チェック
-python3 scripts/build_epub.py    # 現代語訳からEPUBを作る
+uv run scripts/build_aozora.py  # 文字起こしから青空文庫形式とShift_JIS版を作る
+uv run scripts/lint.py          # 現代語訳の機械チェック
+uv run scripts/build_epub.py    # 現代語訳からEPUBを作る
 ```
 
 ## 翻訳の指針
