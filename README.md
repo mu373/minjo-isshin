@@ -1,0 +1,40 @@
+# 民情一新 現代語訳
+
+福澤諭吉『民情一新』（明治12年／1879年）の翻刻と現代語訳。
+
+## 構成
+
+| ディレクトリ | 内容 |
+|---|---|
+| `original/` | 原本PDF、IIIFマニフェスト |
+| `transcription/` | 翻刻。`minjo_isshin_ocr.txt`（原本の行どおり。これを手で直す）と、そこから生成する `minjo_isshin_aozora.txt`（青空文庫形式）、`minjo_isshin_aozora_sjis.zip`（同 Shift_JIS） |
+| `translation/` | 現代語訳 `minjo_isshin_modern_japanese.md` とEPUB |
+| `docs/` | 翻訳ガイド |
+| `scripts/` | 青空文庫形式とShift_JIS版の生成（`build_aozora.py`, `sjis_gaiji.tsv`）、EPUB生成（`build_epub.py`, `book.css`）、原稿チェック（`lint.py`） |
+
+## 原本
+
+底本は慶應義塾大学所蔵の著者蔵版（明治12年8月刊、請求記号 福 31-5 著作）。
+
+- 書誌情報: https://dcollections.lib.keio.ac.jp/ja/fukuzawa/a31/95
+- 原本PDF: https://iiif.lib.keio.ac.jp/FKZ/F7-A31/pdf/F7-A31.pdf
+- IIIFマニフェスト: https://dcollections.lib.keio.ac.jp/sites/default/files/iiif/FKZ/F7-A31/manifest.json
+
+原本PDFは次のコマンドで取得できる。原本N頁は、PDFのN+10ページにあたる。
+
+```sh
+curl -o original/minjo_isshin_original.pdf https://iiif.lib.keio.ac.jp/FKZ/F7-A31/pdf/F7-A31.pdf
+```
+
+## 生成とチェック
+
+```sh
+python3 scripts/build_aozora.py  # 翻刻から青空文庫形式とShift_JIS版を作る
+python3 scripts/lint.py          # 現代語訳の機械チェック
+python3 scripts/build_epub.py    # 現代語訳からEPUBを作る
+```
+
+## 翻訳の指針
+
+- 一般的な指針: [docs/TRANSLATION_GUIDE.md](docs/TRANSLATION_GUIDE.md)
+- 本書固有の決まり（用語集、頁リンク、仕上げのチェック）: [docs/BOOK_GUIDE.md](docs/BOOK_GUIDE.md)
