@@ -1,0 +1,30 @@
+html { -webkit-writing-mode: vertical-rl; writing-mode: vertical-rl; -epub-writing-mode: vertical-rl; text-orientation: mixed; }
+.num { -webkit-text-combine: horizontal; text-combine-upright: all; }
+body { margin: 0; line-height: 1.8; font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", serif; line-break: strict; word-break: normal; }
+h1 { font-size: 1.55em; line-height: 1.5; margin: 0 0 0 1em; }
+p { margin: 0 0 0 .35em; }
+.ref { margin-top: 1.2em; font-size: .82em; }
+table { -webkit-writing-mode: horizontal-tb; writing-mode: horizontal-tb; -epub-writing-mode: horizontal-tb; width: auto; border-collapse: collapse; margin: .8em 0; font-size: .92em; }
+th, td { text-align: start; vertical-align: top; border-bottom: 1px solid; padding: .25em; }
+tr { break-inside: avoid; }
+nav li { margin: 0 0 0 .55em; }
+.prose p { margin: 0; text-indent: 1em; text-align: justify; text-align-last: start; }
+.prose p.bracket { text-indent: 0; }
+.prose p.signature, .prose p.ending { margin: 0 .8em 0 0; text-indent: 0; text-align: end; text-align-last: end; }
+h1 { break-after: avoid; }
+
+.contents ol { list-style: none; margin: 0; padding: 0; }
+.contents li { margin: 0 0 0 .75em; line-height: 1.6; }
+.contents a { display: block; color: inherit; text-decoration: none; }
+.contents li + li a { padding-top: 4em; text-indent: -4em; }
+.chapter-number { white-space: nowrap; }
+
+.annotation { font-size: .9em; }
+html.horizontal { -webkit-writing-mode: horizontal-tb; -epub-writing-mode: horizontal-tb; writing-mode: horizontal-tb; }
+.cover { display: block; width: 100%; height: 100vh; object-fit: contain; }
+.horizontal table { width: 100%; margin: 0; table-layout: fixed; }
+.horizontal caption { font-weight: bold; text-align: start; margin: 0 0 .5em; }
+.horizontal th, .horizontal td { overflow-wrap: anywhere; }
+.horizontal thead { display: table-header-group; }
+.horizontal tr { page-break-inside: avoid; }
+.horizontal h1 { margin: 0 0 .7em; }
