@@ -20,7 +20,7 @@ pdftoppm -f $((N+10)) -l $((N+10)) -r 100 -png original/minjo_isshin_original.pd
 - 頁の範囲は「原本N–M頁」と書く（enダッシュ）。
 - リンク先は開始頁にする。
 
-## 翻刻
+## 文字起こし
 
 - 手で直すのは `transcription/minjo_isshin_ocr.txt` だけ。`minjo_isshin_aozora.txt` と `minjo_isshin_aozora_sjis.zip` は、`python3 scripts/build_aozora.py` で作り直す。
 - `minjo_isshin_ocr.txt` は原本の行どおりに改行しているので、誤りが行をまたいでいることがある。
