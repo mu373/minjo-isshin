@@ -2,6 +2,7 @@ html { -webkit-writing-mode: vertical-rl; writing-mode: vertical-rl; -epub-writi
 .num { -webkit-text-combine: horizontal; text-combine-upright: all; }
 body { margin: 0; line-height: 1.8; font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", serif; line-break: strict; word-break: normal; }
 h1 { font-size: 1.55em; line-height: 1.5; margin: 0 0 0 1em; }
+.prose h1 + h2 { font-size: 1.05em; line-height: 1.6; margin: 1em 0 0 1.2em; break-after: avoid; }
 p { margin: 0 0 0 .35em; }
 .ref { margin-top: 1.2em; font-size: .82em; }
 table { -webkit-writing-mode: horizontal-tb; writing-mode: horizontal-tb; -epub-writing-mode: horizontal-tb; width: auto; border-collapse: collapse; margin: .8em 0; font-size: .92em; }
